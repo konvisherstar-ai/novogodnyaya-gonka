@@ -1,0 +1,12 @@
+{
+  "name": "new-year-sleigh-race",
+  "version": "1.0.0",
+  "description": "Multiplayer New Year sleigh race for Windows host screen and guest phones",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1",
+    "qrcode": "^1.5.4"
+  }
+}
