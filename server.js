@@ -10,6 +10,13 @@ const io = new Server(server, { maxHttpBufferSize: 1e6 });
 const PORT = process.env.PORT || 3000;
 const PUBLIC_URL = (process.env.PUBLIC_URL || "").replace(/\/$/, "");
 app.use(express.static(path.join(__dirname, "public")));
+app.get("/play", (req, res) => {
+  res.sendFile(path.join(__dirname, "public", "play.html"));
+});
+
+app.get("/host", (req, res) => {
+  res.sendFile(path.join(__dirname, "public", "host.html"));
+});
 
 let players = new Map();
 let race = { state: "waiting", endsAt: 0, duration: 60, winnerId: null };
